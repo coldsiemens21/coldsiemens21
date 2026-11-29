@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on no one
 - 📫 How to reach me somehow
 - 😄 Pronouns: he/they
-- ⚡ Fun fact: im lesbian
+- ⚡ Fun fact: i love yulia
 - 
 
 
