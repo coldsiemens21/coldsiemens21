@@ -5,7 +5,7 @@
 - 📫 How to reach me somehow
 - 😄 Pronouns: he/they
 - ⚡ Fun fact: i love yulia
-- 
+- ❤️ My Love: Yulia
 
 
 <!---
